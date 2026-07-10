@@ -14,15 +14,11 @@
 <br/>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=vercel&logoColor=white)](https://your-portfolio-url.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-4C1D95?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-linkedin-handle)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-4C1D95?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/pavithrakishore)
 [![Email](https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pavithrakishore835@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-1E1B4B-purple?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PavithraKishore05)
 
 <br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=PavithraKishore05&color=6D28D9&style=for-the-badge&label=PROFILE+VIEWS)
-![Followers](https://img.shields.io/github/followers/PavithraKishore05?style=for-the-badge&color=6D28D9&labelColor=1E1B4B)
-![Stars](https://img.shields.io/github/stars/PavithraKishore05?style=for-the-badge&color=6D28D9&labelColor=1E1B4B)
 
 </div>
 
@@ -51,27 +47,16 @@ I care about building systems that are **fast, secure, and genuinely useful** �
 ![Python](https://skillicons.dev/icons?i=python) ![JavaScript](https://skillicons.dev/icons?i=javascript) ![C](https://skillicons.dev/icons?i=c) ![SQL](https://img.shields.io/badge/SQL-4C1D95?style=flat-square&logo=postgresql&logoColor=white)
 
 **Frontend**
-![React](https://skillicons.dev/icons?i=react) ![HTML5](https://skillicons.dev/icons?i=html) ![CSS3](https://skillicons.dev/icons?i=css) ![Tailwind](https://skillicons.dev/icons?i=tailwind)
+![React](https://skillicons.dev/icons?i=react) ![HTML5](https://skillicons.dev/icons?i=html) ![CSS3](https://skillicons.dev/icons?i=css) 
 
 **Backend & Databases**
-![Node.js](https://skillicons.dev/icons?i=nodejs) ![Express](https://skillicons.dev/icons?i=express) ![MongoDB](https://skillicons.dev/icons?i=mongodb) ![MySQL](https://skillicons.dev/icons?i=mysql) ![PostgreSQL](https://skillicons.dev/icons?i=postgresql) ![Firebase](https://skillicons.dev/icons?i=firebase) ![Flask](https://skillicons.dev/icons?i=flask)
+![Node.js](https://skillicons.dev/icons?i=nodejs) ![Express](https://skillicons.dev/icons?i=express) ![MongoDB](https://skillicons.dev/icons?i=mongodb) ![MySQL](https://skillicons.dev/icons?i=mysql) ![PostgreSQL](https://skillicons.dev/icons?i=postgresql) ![Flask](https://skillicons.dev/icons?i=flask)
 
 **Cloud, DevOps & Tooling**
 ![Docker](https://skillicons.dev/icons?i=docker) ![Git](https://skillicons.dev/icons?i=git) ![GitHub](https://skillicons.dev/icons?i=github) ![VSCode](https://skillicons.dev/icons?i=vscode)
 
 **Computer Vision & AI**
 ![OpenCV](https://img.shields.io/badge/OpenCV-4C1D95?style=flat-square&logo=opencv&logoColor=white) ![MediaPipe](https://img.shields.io/badge/MediaPipe-6D28D9?style=flat-square&logo=google&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-1E1B4B?style=flat-square&logo=jsonwebtokens&logoColor=white)
-
----
-
-## AI / GenAI Expertise
-
-| Domain | Proficiency | Details |
-|---|---|---|
-| LLM API Integration | ●●●●○ | Groq LLM API integration for resume analysis, ATS scoring, and interview question generation |
-| Computer Vision | ●●●●○ | Real-time hand landmark detection and gesture classification with OpenCV + MediaPipe |
-| Prompt-Driven Application Design | ●●●○○ | Designing AI-assisted features (skill recommendations, smart resume building) around LLM outputs |
-| Applied ML Tooling | ●●●○○ | Translating model outputs into real product features rather than pure research use |
 
 ---
 
@@ -167,57 +152,20 @@ Working within a cross-functional team of 9+ engineers on Robowave, a hand gestu
 
 </div>
 
----
 
-## Certifications
-
-> _Add your badges here as you complete them — structure ready for AWS, Google Cloud, NVIDIA, HackerRank, etc._
-
-<div align="center">
-
-![AWS](https://img.shields.io/badge/AWS-Cloud%20Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-Intro%20to%20LLMs-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![HackerRank](https://img.shields.io/badge/HackerRank-Problem%20Solving-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)
-
-</div>
-
----
 
 ## Coding Profiles
 
 <div align="center">
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/your-handle)
-[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://geeksforgeeks.org/user/your-handle)
-[![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://hackerrank.com/your-handle)
-[![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://codechef.com/users/your-handle)
+[![LeetCode](https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/Pavithra_0803/)
+
+[![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/TechTitan_wXtrm)
 
 </div>
 
 ---
 
-## GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=PavithraKishore05&show_icons=true&theme=radical&hide_border=true&bg_color=1E1B4B&title_color=A78BFA&icon_color=A78BFA&text_color=E5E7EB" width="49%"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=PavithraKishore05&theme=radical&hide_border=true&background=1E1B4B&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA" width="49%"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PavithraKishore05&layout=compact&theme=radical&hide_border=true&bg_color=1E1B4B&title_color=A78BFA&text_color=E5E7EB" width="49%"/>
-
-</div>
-
----
-
-## GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=PavithraKishore05&theme=radical&no-frame=true&column=7&margin-w=10&margin-h=10&bg-color=1E1B4B" width="90%"/>
-
-</div>
-
----
 
 ## Contribution Activity
 
@@ -226,18 +174,6 @@ Working within a cross-functional team of 9+ engineers on Robowave, a hand gestu
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=PavithraKishore05&theme=redical&bg_color=1E1B4B&color=A78BFA&line=A78BFA&point=E5E7EB" width="95%"/>
 
 </div>
-
----
-
-## Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/PavithraKishore05/PavithraKishore05/output/github-contribution-grid-snake-dark.svg" width="95%"/>
-
-</div>
-
-> _Note: the snake animation requires a one-time GitHub Actions workflow set up on your profile repo (`PavithraKishore05/PavithraKishore05`) — let me know if you want the workflow file for this._
 
 ---
 
@@ -257,7 +193,7 @@ Open To:     SDE Internships/New-Grad Roles · Open Source Contributions
 <div align="center">
 
 [![Gmail](https://img.shields.io/badge/pavithrakishore835%40gmail.com-6D28D9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pavithrakishore835@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-4C1D95?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-linkedin-handle)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-4C1D95?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/pavithrakishore)
 [![GitHub](https://img.shields.io/badge/GitHub-1E1B4B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PavithraKishore05)
 [![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://your-portfolio-url.com)
 
@@ -267,7 +203,6 @@ Open To:     SDE Internships/New-Grad Roles · Open Source Contributions
 
 <div align="center">
 
-<i>"Code is easy. Judgment is hard — build things that matter."</i>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/>
 
