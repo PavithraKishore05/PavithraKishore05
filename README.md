@@ -140,7 +140,7 @@ A three-module platform — Resume Analyser, Resume Optimizer, and Interview Que
 | **Performance** | Real-time LLM response handling with async request management |
 | **Security** | Input validation on resume/JD parsing pipeline |
 | **Impact** | Automates resume-to-JD matching and interview prep in a single flow |
-| **Repository** | [github.com/PavithraKishore05](https://github.com/PavithraKishore05) |
+| **Repository** | [github.com/PavithraKishore05](https://github.com/PavithraKishore05/Final-RoleNavigator) |
 
 Built to solve a real, personal problem — tailoring resumes to job descriptions is tedious and error-prone by hand. RoleNavigator automates the analysis and gives structured, actionable feedback instead of a raw ATS score.
 
@@ -160,7 +160,7 @@ A full-stack web application enabling students to discover, bookmark, and regist
 | **Performance** | RESTful API design for event CRUD operations |
 | **Security** | JWT-based authentication with role-based access control (RBAC) |
 | **Impact** | Streamlines event discovery and registration for the college community |
-| **Repository** | [github.com/PavithraKishore05](https://github.com/PavithraKishore05) |
+| **Repository** | [github.com/PavithraKishore05](https://github.com/PavithraKishore05/clubhub) |
 
 Focused on getting the access-control layer right — admins and students hit the same API surface but with clearly separated permissions, enforced at the middleware level.
 
